@@ -1,0 +1,31 @@
+{
+  "name": "neet-pg-counselling-backend",
+  "version": "1.0.0",
+  "description": "Production-ready backend for NEET PG/MDS Counselling CRM & Student Portal",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "@google/genai": "^2.10.0",
+    "@google/generative-ai": "^0.24.1",
+    "@pinecone-database/pinecone": "^8.0.0",
+    "bcrypt": "^5.1.1",
+    "bullmq": "^5.79.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.19.2",
+    "ioredis": "^5.11.1",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.3.1",
+    "redis": "^6.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
